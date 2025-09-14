@@ -1,0 +1,106 @@
+{
+	"info": {
+		"_postman_id": "c730db78-2ec9-4ea0-93a8-f59828fc2ad5",
+		"name": "Ostad_Xm_test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48404086",
+		"_collection_link": "https://talukder15-4904-296220.postman.co/workspace/081ba06f-6eed-4b71-86a3-96d0f828695a/collection/48404086-c730db78-2ec9-4ea0-93a8-f59828fc2ad5?action=share&source=collection_link&creator=48404086"
+	},
+	"item": [
+		{
+			"name": "GetEvershop",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://demo.evershop.io",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"evershop",
+						"io"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get_Nike_react_infinity_run_flyknit",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://demo.evershop.io/search?keyword=Nike+react+infinity+run+flyknit",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"evershop",
+						"io"
+					],
+					"path": [
+						"search"
+					],
+					"query": [
+						{
+							"key": "keyword",
+							"value": "Nike+react+infinity+run+flyknit"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AddProducts",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"sku\" :\"NJC78436-Black-S\", \r\n    \"qty\" : \"3\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://demo.evershop.io/api/cart/mine/items",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"evershop",
+						"io"
+					],
+					"path": [
+						"api",
+						"cart",
+						"mine",
+						"items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "VIew_Add_To_Cart",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://demo.evershop.io/cart",
+					"protocol": "https",
+					"host": [
+						"demo",
+						"evershop",
+						"io"
+					],
+					"path": [
+						"cart"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
